@@ -25,7 +25,7 @@ class AlumnoFactory extends Factory
             'fecha_nacimiento'=>$this->faker->date(),
             'carrera'=>$this->faker->randomElement(['Ingeniería en Sistemas', 'Ingeniería Civil', 'Administración de Empresas']),
             'semestre'=>$this->faker->numberBetween(1,12),
-            'estado'=>$this->faker->randomElement(['Activo','Inactivo','Graduado','Suspendido']),
+            'estado'=>$this->faker->randomElement(['activo','inactivo','graduado','suspendido']),
         ];
     }
 }
